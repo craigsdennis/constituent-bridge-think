@@ -1,0 +1,33 @@
+{
+  "name": "constituent-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "check": "tsc --noEmit",
+    "dev": "npm run build && wrangler dev --persist-to .wrangler/demo-state",
+    "deploy": "npm run build && wrangler deploy",
+    "types": "wrangler types worker-configuration.generated.d.ts"
+  },
+  "dependencies": {
+    "@cloudflare/ai-chat": "latest",
+    "@cloudflare/think": "latest",
+    "@vitejs/plugin-react": "latest",
+    "agents": "latest",
+    "ai": "latest",
+    "postal-mime": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "vite": "latest",
+    "workers-ai-provider": "latest",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "typescript": "latest",
+    "wrangler": "latest"
+  }
+}
